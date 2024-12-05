@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Graphe de Force D3.js</title>
+    <meta name="description" content="Visualisation interactive d'un graphe de force utilisant D3.js pour explorer les relations entre les nœuds.">
+    <!-- Charger D3.js version 6 -->
+    <script src="https://d3js.org/d3.v6.min.js"></script>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+        }
+
+        /* Partie gauche : description et menu */
+        .left {
+            width: 250px; /* Largeur fixe pour la partie gauche */
+            background-color: #f4f4f4;
+            padding: 20px;
+            box-sizing: border-box;
+            overflow-y: auto;
+        }
+
+        /* Partie droite : graphique */
+        .right {
+            flex: 1;
+            background-color: #fff;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        svg {
+            width: 100%;
+            height: 100%;
+            border: 1px solid #ccc;
+        }
+
+        .header {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .auteur {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .menu {
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .menu label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .menu input {
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Partie gauche : description et menu -->
+    <div class="left">
+        <div class="header">Graphe de Force D3.js</div>
+        <div class="description">Visualisation interactive d'un graphe de force utilisant D3.js pour explorer les relations entre les nœuds.</div>
+        <div class="auteur">Messar Cylia et Elissa Tagzirt</div>
+    </div>
+
+    <!-- Partie droite : graphique -->
+    <div class="right">
+        <!-- Conteneur SVG pour le graphique -->
+        <svg></svg>
+    </div>
+
+    <!-- Inclusion du fichier JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
